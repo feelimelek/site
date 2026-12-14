@@ -17,6 +17,7 @@
       <a href="#research">Research</a>
       <a href="#ibm">IBM</a>
       <a href="#whazzi">Whazzi</a>
+      <a href="#notafacil">Nota Fácil</a>
     </nav>
   </div>
 </header>
@@ -38,8 +39,9 @@
         technology for well-being and genuine connection · online harms and content moderation
       </p>
       <p class="meta">
-        Below are four projects that show how I work: a research project in genetics, a product I have
-        been developing since I was 14, and two systems I built professionally. For each one I describe
+        Below are five projects that show how I work: a research project in genetics, a product I have
+        been developing since I was 14, two systems I built professionally and a recent experiment in
+        human-in-the-loop AI. For each one I describe
         my role, the problem, the process, the result and what I learned.
       </p>
 
@@ -48,6 +50,7 @@
         <li><a href="#research"><img src="assets/research-gene-network.jpg" alt=""><strong>Schizophrenia, evolution &amp; neurodevelopment</strong><span>High-school research in genetics and bioinformatics · 2016–2018</span></a></li>
         <li><a href="#ibm"><img src="assets/thumb-ibm.svg" alt=""><strong>Front end for a large-scale IoT system</strong><span>Software development at IBM · 2021–2025</span></a></li>
         <li><a href="#whazzi"><img src="assets/thumb-whazzi.svg" alt=""><strong>Whazzi</strong><span>Connecting a govtech startup's apps to WhatsApp · 2025–today</span></a></li>
+        <li><a href="#notafacil"><img src="assets/thumb-notafacil.svg" alt=""><strong>Nota Fácil</strong><span>An AI assistant that stops for human approval · 2026</span></a></li>
       </ul>
     </section>
 
@@ -277,6 +280,63 @@
           their most personal app, a question close to what I want to research.
         </p>
         <ul class="tags"><li>Next.js</li><li>Nest.js</li><li>Supabase</li><li>WhatsApp integration</li><li>Product management</li></ul>
+      </div>
+    </section>
+
+
+    <!-- 5. Nota Fácil -->
+    <section class="project" id="notafacil">
+      <p class="eyebrow">Human-in-the-loop AI</p>
+      <h2>Nota Fácil: an AI assistant that stops before it acts</h2>
+      <p class="facts">
+        <b>Role:</b> creator: problem definition, product requirements, safety rules and beta design ·
+        <b>Stage:</b> early beta, one real end-to-end run (December 2026)
+      </p>
+
+      <div class="block">
+        <h3>Problem</h3>
+        <p>
+          Since November 2026, small businesses in Brazil's simplified tax regime must issue service invoices
+          on a new national government portal. The form has four screens and dozens of fields that barely change
+          from one invoice to the next, and a wrong tax code means rework and fiscal risk. Automating it is tempting,
+          but handing an AI agent the power to issue legal documents on someone's behalf raises the question I care
+          about most: how much autonomy should a system have, and where should the person stay in control?
+        </p>
+      </div>
+
+      <div class="block">
+        <h3>Process</h3>
+        <ul>
+          <li>Wrote a product requirements document: personas (recurring service providers and accounting offices),
+            the regulation behind the change, the value proposition and a phased plan.</li>
+          <li>Built the assistant as a Claude skill that runs in the person's own browser session. The person writes one
+            sentence ("invoice for Client A, R$ 1,000, description X"); the assistant drafts the invoice from the person's
+            profile, fills in the portal and compares the final screen with the approved draft.</li>
+          <li>Designed explicit safety rules: it never asks for or stores government passwords; it never clicks "Issue"
+            without an explicit approval for that specific invoice; it stops at logins, captchas, unexpected values or any
+            case outside its scope; and it treats text read from the portal as data, not instructions.</li>
+          <li>Designed a 4–6 week beta with 3–5 providers that logs every manual intervention, with consent terms and
+            metrics: share of invoices without intervention, invoices that differ from what was approved (target: zero),
+            and time from request to final screen.</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h3>Result</h3>
+        <p>
+          On December 8, 2026, the assisted flow worked end to end with one real invoice. The beta with
+          external users has not run yet, so there are no usage results so far.
+        </p>
+      </div>
+
+      <div class="block">
+        <h3>What I learned</h3>
+        <p>
+          Designing an AI agent is mostly designing its limits: when it should stop, what it must show the person, and
+          how to measure every time a human had to step in. Counting interventions turned "is the person in control?" into
+          something observable, a method I would like to bring to research on recommender systems and user autonomy.
+        </p>
+        <ul class="tags"><li>AI agents</li><li>Human-in-the-loop</li><li>Product requirements</li><li>Safety design</li><li>Civic tech</li></ul>
       </div>
     </section>
 
