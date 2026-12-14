@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" role="img" aria-label="Illustration: an assistant fills a form, then waits at a human approval checkpoint before submitting">
-<rect width="400" height="225" fill="#f1ecf7"/>
-<rect x="30" y="35" width="130" height="155" rx="10" fill="#fff" stroke="#4b0082" stroke-width="2"/>
-<g fill="#4b0082" opacity=".25"><rect x="45" y="55" width="70" height="8" rx="4"/><rect x="45" y="85" width="100" height="8" rx="4"/><rect x="45" y="115" width="85" height="8" rx="4"/><rect x="45" y="145" width="95" height="8" rx="4"/></g>
-<g fill="#c28b17"><rect x="45" y="68" width="100" height="6" rx="3"/><rect x="45" y="98" width="60" height="6" rx="3"/><rect x="45" y="128" width="90" height="6" rx="3"/><rect x="45" y="158" width="50" height="6" rx="3"/></g>
-<path d="M170 112 L215 112" stroke="#4b0082" stroke-width="3" stroke-dasharray="6 5"/>
-<circle cx="250" cy="112" r="34" fill="#fff" stroke="#c28b17" stroke-width="4"/>
-<path d="M236 113 l10 10 l20 -22" fill="none" stroke="#4b0082" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M286 112 L320 112" stroke="#4b0082" stroke-width="3"/>
-<rect x="320" y="92" width="56" height="40" rx="20" fill="#4b0082"/>
+<rect width="400" height="225" fill="#ecebf4"/>
+<rect x="30" y="35" width="130" height="155" rx="10" fill="#fff" stroke="#4a3f78" stroke-width="2"/>
+<g fill="#4a3f78" opacity=".25"><rect x="45" y="55" width="70" height="8" rx="4"/><rect x="45" y="85" width="100" height="8" rx="4"/><rect x="45" y="115" width="85" height="8" rx="4"/><rect x="45" y="145" width="95" height="8" rx="4"/></g>
+<g fill="#b5476b"><rect x="45" y="68" width="100" height="6" rx="3"/><rect x="45" y="98" width="60" height="6" rx="3"/><rect x="45" y="128" width="90" height="6" rx="3"/><rect x="45" y="158" width="50" height="6" rx="3"/></g>
+<path d="M170 112 L215 112" stroke="#4a3f78" stroke-width="3" stroke-dasharray="6 5"/>
+<circle cx="250" cy="112" r="34" fill="#fff" stroke="#b5476b" stroke-width="4"/>
+<path d="M236 113 l10 10 l20 -22" fill="none" stroke="#4a3f78" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M286 112 L320 112" stroke="#4a3f78" stroke-width="3"/>
+<rect x="320" y="92" width="56" height="40" rx="20" fill="#4a3f78"/>
 <path d="M340 112 l8 0 m-4 -6 l6 6 l-6 6" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
 </svg>
