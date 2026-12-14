@@ -60,6 +60,7 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.25; 
   border-top: 4px solid var(--indigo);
 }
 .index li:nth-child(even) a { border-top-color: var(--amber); }
+.index li:nth-child(4) a { border-top-color: #3e8a72; }
 .index a:hover { box-shadow: 0 4px 18px rgba(74, 63, 120, .10); color: var(--ink); }
 .index a { padding: 0 0 1.1rem; overflow: hidden; }
 .index img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: center top; background: #fff; border-bottom: 1px solid var(--line); margin-bottom: .9rem; }
