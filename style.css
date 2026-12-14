@@ -61,6 +61,11 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.25; 
 }
 .index li:nth-child(even) a { border-top-color: var(--amber); }
 .index a:hover { box-shadow: 0 4px 18px rgba(75, 0, 130, .08); color: var(--ink); }
+.index a { padding: 0 0 1.1rem; overflow: hidden; }
+.index img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: center top; background: #fff; border-bottom: 1px solid var(--line); margin-bottom: .9rem; }
+.index strong, .index span { display: block; padding: 0 1.2rem; }
+.interests { font-size: .98rem; color: var(--ink); background: #f1ecf7; border-radius: 8px; padding: .7rem 1rem; }
+.interests b { color: var(--indigo); }
 .index strong { display: block; font-size: 1.02rem; margin-bottom: .25rem; }
 .index span { color: var(--muted); font-size: .9rem; }
 
