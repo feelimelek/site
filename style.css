@@ -105,3 +105,10 @@ footer a { margin-right: 1rem; }
   .index { grid-template-columns: 1fr; }
   .hero { padding-top: 3rem; }
 }
+
+/* Home page */
+.hobbies { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.hobbies li { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.2rem; }
+.hobbies h3 { font-family: inherit; font-size: 1rem; color: var(--indigo); margin: 0 0 .3rem; }
+.hobbies p { margin: 0; font-size: .95rem; color: var(--ink); }
+@media (max-width: 640px) { .hobbies { grid-template-columns: 1fr; } }
