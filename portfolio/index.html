@@ -30,20 +30,13 @@
       <p class="eyebrow">Portfolio</p>
       <h1>Building technology that starts from human questions</h1>
       <p class="lede">
-        I am a software developer from São Paulo, Brazil, with a B.Sc. in Information Systems from the
-        University of São Paulo (USP). I am interested in the human and technical sides of algorithms:
-        how recommendation systems can support people's autonomy, well-being and genuine connection
-        instead of competing for their attention.
+        Software developer from São Paulo, Brazil (B.Sc. Information Systems, University of São Paulo).
+        I am interested in how recommendation systems can support people's autonomy, well-being and genuine
+        connection instead of competing for their attention.
       </p>
       <p class="interests">
         <b>Research interests:</b> recommender systems and user autonomy · algorithmic literacy and transparency ·
         technology for well-being and genuine connection · online harms and content moderation
-      </p>
-      <p class="meta">
-        Below are five projects that show how I work: a research project in genetics, a product I have
-        been developing since I was 14, two systems I built professionally and a recent experiment in
-        human-in-the-loop AI. For each one I describe
-        my role, the problem, the process, the result and what I learned.
       </p>
 
       <ul class="index">
@@ -59,313 +52,121 @@
     <section class="project" id="getby">
       <p class="eyebrow">Product &amp; applied research</p>
       <h2>GetBy → Simboh</h2>
-      <p class="facts">
-        <b>Role:</b> creator; sole author of the undergraduate capstone ·
-        <b>Advisor:</b> Prof. Violeta Sun (USP, 2023) ·
-        <b>Stage:</b> early prototype, not yet tested with users
-      </p>
+      <p class="facts"><b>Role:</b> creator and sole author · <b>Advisor:</b> Prof. Violeta Sun (USP) · <b>Stage:</b> prototype, not yet tested with users</p>
 
-      <div class="block">
-        <h3>Problem</h3>
-        <p>
-          Growing up, I felt how social media shaped my self-esteem and turned friendship into a number
-          of likes. Most recommendation systems optimize for engagement. I wanted to ask the opposite
-          question: what would a system look like if it recommended things to do and people to do them
-          with, based on how you feel, and left you in control?
-        </p>
+      <dl class="summary">
+        <dt>What</dt>
+        <dd>An app that recommends things to do, and people to do them with, based on how you feel. Suggestions come from the
+          community and are ranked by how much they helped others; after five unhelpful suggestions, it points to a specialist
+          instead of recommending more.</dd>
+        <dt>How</dt>
+        <dd>Started at 14 with an MVP in MIT App Inventor (Technovation Challenge, regional winner 2017). Rebuilt as my
+          capstone at USP (2023): literature review, survey data analysis, Lean Startup, React Native, Django, PostgreSQL and
+          Docker. Rebranded as Simboh in 2026 with a marketing plan and a new visual identity built on the metaphor of the bubble.</dd>
+        <dt>Learned</dt>
+        <dd>A recommender that deals with emotions needs limits and humans in the loop by design, and a well-researched idea is
+          not evidence that it works. No clinical validation is claimed.</dd>
+      </dl>
+
+      <div class="gallery">
+        <figure>
+          <img src="../assets/getby-screen-flow.jpg" alt="Four GetBy prototype screens: home, emotion picker, list of suggestions and a suggestion detail." loading="lazy">
+          <figcaption>GetBy prototype (Figma, in Portuguese).</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/simboh-identity.jpg" alt="Simboh visual identity board: palette, logo variations with a soap bubble as the letter o, and the Rubik typeface." loading="lazy">
+          <figcaption>Simboh visual identity (2026). Logo adjusted in Inkscape from a friend's first version.</figcaption>
+        </figure>
       </div>
 
-      <div class="block">
-        <h3>Process</h3>
-        <ul>
-          <li><b>2016–2017, first version.</b> At 14 I joined an ideas incubator for teenagers, named the
-            app GetBy (after the Beatles' "With a Little Help from My Friends"), wrote a business plan and
-            entered the Technovation Challenge on my own. With help from a tutor, I learned programming logic
-            and built an MVP in MIT App Inventor.</li>
-          <li><b>2023, capstone at USP.</b> I returned to GetBy as "an application for young people's mental
-            health". I reviewed 39 references (24 academic papers), analyzed data from a 2016 survey on how
-            young people deal with their feelings, studied the app market with a Business Model Canvas, and
-            followed a Lean Startup approach.</li>
-          <li><b>Design.</b> The core flow: the person picks how they feel, receives suggestions ranked by how
-            much they helped other people or whether a specialist approved them, and can either try one
-            ("Bora fazer!", Portuguese for "Let's do it!") or comment. If five suggestions in a row do not help,
-            the app routes them to a specialist instead of continuing to recommend.</li>
-          <li><b>Build.</b> Requirements, user stories, use cases, a 12-class model and a database schema;
-            a layered MVC architecture with React Native, Django and PostgreSQL in Docker containers.</li>
-          <li><b>2026, rebranding as Simboh.</b> The idea grew from a mental-health app into a platform for discovering
-            experiences, activities and connections based on how a person feels, with recommendations crowdsourced from
-            community members (see below).</li>
-        </ul>
-      </div>
-
-      <figure>
-        <img src="../assets/getby-screen-flow.jpg" alt="Four GetBy prototype screens: a home screen with 'Find a tip' and 'Suggest' buttons, an emotion picker with sad, angry and happy faces, a list of suggestions, and a suggestion detail screen with 'Let's do it!' and comment buttons." loading="lazy">
-        <figcaption>GetBy prototype (Figma), "Find a tip" flow: choose an action → choose an emotion → browse suggestions → open one. Interface in Portuguese.</figcaption>
-      </figure>
-
-      <div class="block">
-        <h3>Rebranding: from GetBy to Simboh (2026)</h3>
-        <p>
-          As my final project for a technical course in Marketing (IFSULDEMINAS, 2026), I wrote a marketing plan for
-          Simboh and rebuilt its brand. I defined its mission ("to make it easier to discover experiences that expand each
-          person's horizons, respecting their interests, needs and freedom of choice"), its values (empathy, autonomy,
-          exploration, collectiveness and responsibility) and a voice that is warm, curious and never prescriptive.
-        </p>
-        <p>
-          The visual identity is built on the metaphor of the <b>bubble</b>: going beyond one's own bubble, discovering
-          and seeing from multiple perspectives. I adjusted the logo in Inkscape from a friend's first version, replacing
-          the "o" with an iridescent soap bubble, and chose a palette of teal, indigo, lilac and warm amber with the Rubik typeface.
-        </p>
-        <p>
-          The plan also sets communication rules that follow from the research question: no FOMO, artificial urgency
-          or social comparison. The first test cycle (December 2026 to February 2027) will test messages with potential
-          users aged 18 to 29 and invite them to try prototypes. Product ideas such as a local activity radar and an
-          outing organizer are hypotheses under investigation, not features that exist yet.
-        </p>
-      </div>
-
-      <figure>
-        <img src="../assets/simboh-identity.jpg" alt="Simboh visual identity board: a palette of teal, dark teal, navy, indigo, lilac, violet, amber and cream swatches with hex codes; the simboh wordmark in four versions, where the letter o is a soap bubble; and the Rubik typeface." loading="lazy">
-        <figcaption>Simboh visual identity: palette, logo variations (the "o" is a soap bubble) and typography.</figcaption>
-      </figure>
-
-      <div class="block">
-        <h3>Result</h3>
-        <p>
-          The first version won the Regional Division (Senior) of the Technovation Challenge in 2017.
-          The capstone produced a documented concept, interface designs, data model and an initial
-          implementation with some screens integrated with the backend
-          (<a href="https://github.com/feelimelek/get-by">code on GitHub</a>).
-        </p>
-        <p class="note">
-          Honest status: GetBy/Simboh is still a prototype. It has not been tested with users and has no clinical
-          validation, and it is not meant to replace professional care. The capstone itself lists user testing
-          and review by psychology professionals as the next steps.
-        </p>
-      </div>
-
-      <div class="block">
-        <h3>What I learned</h3>
-        <p>
-          A recommender that deals with emotions needs safeguards built into the design: human experts
-          in the loop, a limit on automated suggestions, and a clear path to real help. I also learned that
-          a well-researched idea is not evidence that it works. That gap is what I want to study in graduate
-          school: how to design and test recommendation systems that support autonomy, transparency and
-          genuine connection.
-        </p>
-        <ul class="tags"><li>Recommender systems</li><li>HCI</li><li>Lean Startup</li><li>React Native</li><li>Django</li><li>PostgreSQL</li><li>Docker</li><li>Figma</li><li>App Inventor</li></ul>
-      </div>
+      <ul class="docs">
+        <li><a href="../docs/simboh-marketing-plan-en.pdf">Simboh marketing plan</a> <span>PDF · English · 2026</span></li>
+        <li><a href="../docs/getby-undergraduate-thesis-pt.pdf">Undergraduate thesis: "GetBy: an application for young people's mental health"</a> <span>PDF · Portuguese · 2023</span></li>
+        <li><a href="../docs/getby-pitch-deck-pt.pdf">GetBy pitch deck</a> <span>PDF · Portuguese</span></li>
+        <li><a href="https://github.com/feelimelek/get-by">Prototype code</a> <span>GitHub</span></li>
+      </ul>
     </section>
 
     <!-- 2. Research -->
     <section class="project" id="research">
       <p class="eyebrow">Scientific research</p>
       <h2>Schizophrenia: establishing relations between evolution and neurodevelopment</h2>
-      <p class="facts">
-        <b>Role:</b> student researcher ·
-        <b>Mentor:</b> Carolina Cappi ·
-        <b>Institution:</b> Escola Alef Peretz, São Paulo · 2016–2018
-      </p>
+      <p class="facts"><b>Role:</b> student researcher · <b>Mentor:</b> Carolina Cappi · Escola Alef Peretz, São Paulo · 2016–2018</p>
 
-      <div class="block">
-        <h3>Problem</h3>
-        <p>
-          Many genetic variants have been associated with schizophrenia, but it is hard to see how they relate
-          to each other. I asked whether looking at them from two angles together, human evolution and brain
-          development, could help organize them. My working hypothesis was that common variants are more often
-          related to the regulation of gene expression, while rare and more damaging variants tend to affect genes
-          important for neurodevelopment. This was a hypothesis to explore, not a conclusion.
-        </p>
-      </div>
-
-      <div class="block">
-        <h3>Process</h3>
-        <ul>
-          <li>Narrowed the topic from genetics in general to schizophrenia, and defined a research question and hypothesis.</li>
-          <li>Collected common, rare and de novo variants associated with schizophrenia from three scientific papers.</li>
-          <li>Built a classification table with about 30 fields per variant and gene: frequency, genomic location,
-            possible effect, gene tolerance, evolutionary signals, conservation across species, regulation and expression.</li>
-          <li>Taught myself to use public bioinformatics tools and databases: UCSC Genome Browser, ExAC, R, GeneMANIA
-            and brain gene-expression data across developmental stages.</li>
-          <li>Explored gene-interaction networks, highlighting genes such as FOXP1 (linked to transcriptional regulation and
-            language) and others including NRXN1, AKT3 and DPP10.</li>
-          <li>Learned to explain the work to non-specialists using analogies and cards I created for science fairs.</li>
-        </ul>
-      </div>
+      <dl class="summary">
+        <dt>What</dt>
+        <dd>Explored whether looking at schizophrenia-associated genetic variants through human evolution and brain development
+          together could help organize them, with the hypothesis that common variants relate more to gene regulation and rare
+          ones to neurodevelopmental genes.</dd>
+        <dt>How</dt>
+        <dd>Built a ~30-field classification of common, rare and de novo variants from three papers, and taught myself UCSC Genome
+          Browser, ExAC, R and GeneMANIA to explore expression data and gene networks.</dd>
+        <dt>Result</dt>
+        <dd>3rd place in Cellular and Molecular Biology and ABRIC award at MOSTRATEC 2017; finalist at FEBRACE 2018. An exploratory
+          analysis, not a causal finding.</dd>
+      </dl>
 
       <figure>
-        <img src="../assets/research-gene-network.jpg" alt="Gene interaction network from GeneMANIA: about fifty genes as black nodes connected by co-expression, co-localization and interaction edges, including FOXP1, AKT3, NRXN1, NOL4, DPP10 and CEP170." loading="lazy">
-        <figcaption>Gene-interaction network I built in GeneMANIA from the candidate genes (edges: co-expression, co-localization, shared protein domains, physical and genetic interactions).</figcaption>
+        <img src="../assets/research-gene-network.jpg" alt="Gene interaction network from GeneMANIA with about fifty candidate genes, including FOXP1, AKT3 and NRXN1." loading="lazy">
+        <figcaption>Gene-interaction network I built in GeneMANIA from the candidate genes.</figcaption>
       </figure>
 
-      <div class="block">
-        <h3>Result</h3>
-        <ul>
-          <li>3rd place, Cellular and Molecular Biology, and ABRIC award at <b>MOSTRATEC 2017</b>, an international science and technology fair.</li>
-          <li>Finalist at <b>FEBRACE 2018</b>, the Brazilian Science and Engineering Fair (USP).</li>
-        </ul>
-        <p>The output was an organized dataset, a variant classification and a network exploration that pointed to
-          genes worth studying further. It was not a causal finding about schizophrenia.</p>
-      </div>
-
-      <div class="block">
-        <h3>What I learned</h3>
-        <p>
-          This was my first experience of real research: refining a question, reading literature beyond my level,
-          learning tools on my own and organizing messy data into something analyzable. It also showed me how much I
-          enjoy studying the mind from both a biological and a human perspective, an interest that later led me to
-          mental health and well-being in technology.
-        </p>
-        <ul class="tags"><li>Bioinformatics</li><li>Genetics</li><li>Neuroscience</li><li>Network analysis</li><li>R</li><li>Science communication</li></ul>
-      </div>
+      <ul class="docs">
+        <li><a href="../docs/schizophrenia-research-report-pt.pdf">Full research report</a> <span>PDF · Portuguese · 2017</span></li>
+      </ul>
     </section>
 
     <!-- 3. IBM -->
     <section class="project" id="ibm">
       <p class="eyebrow">Software engineering</p>
       <h2>Front end for a large-scale IoT system</h2>
-      <p class="facts">
-        <b>Role:</b> intern (2021–2023), then application developer (2023–2025) ·
-        <b>Organization:</b> IBM Brazil, for a major Brazilian energy client
-      </p>
+      <p class="facts"><b>Role:</b> intern (2021–2023), then application developer (2023–2025) · IBM Brazil, for a major Brazilian energy client</p>
 
-      <div class="block">
-        <h3>Problem</h3>
-        <p>
-          The client needed the web front end of a large-scale IoT system. It had to fit an existing Django
-          backend and an enterprise delivery process with many stakeholders and direct contact with the client.
-        </p>
-      </div>
-
-      <div class="block">
-        <h3>Process</h3>
-        <ul>
-          <li>Developed front-end features in React.js, JavaScript, Material UI, HTML and CSS, integrated with a Django REST Framework API and PostgreSQL.</li>
-          <li>Worked in a client-facing team using SAFe agile, with GitLab, Jenkins and Jira.</li>
-          <li>Supported the team with testing, code changes under review and documentation.</li>
-          <li>Before this project, worked with Angular and React Native on projects for large Brazilian banks, and trained in Enterprise Design Thinking.</li>
-        </ul>
-      </div>
-
-      <div class="block">
-        <h3>Result</h3>
-        <p>
-          I delivered front-end features for the client's system as part of the team, and grew from intern to
-          application developer over three and a half years at IBM.
-        </p>
-      </div>
-
-      <div class="block">
-        <h3>What I learned</h3>
-        <p>
-          How to build software inside a large system I did not design: reading other people's code, working with
-          clients' requirements and shipping through review and CI pipelines. It also made me curious about the people
-          on the other side of the screen, and how interfaces shape what they can see and decide.
-        </p>
-        <ul class="tags"><li>React.js</li><li>Material UI</li><li>Django REST</li><li>PostgreSQL</li><li>Jenkins</li><li>SAFe</li></ul>
-      </div>
+      <dl class="summary">
+        <dt>What</dt>
+        <dd>Front-end features for a large-scale IoT system, in React.js and Material UI, integrated with a Django REST API,
+          in a client-facing team using SAFe, GitLab and Jenkins. Earlier: Angular and React Native for large Brazilian banks.</dd>
+        <dt>Learned</dt>
+        <dd>Building inside a large system I did not design: reading others' code, working from client requirements, and
+          shipping through review and CI.</dd>
+      </dl>
     </section>
 
     <!-- 4. Whazzi -->
     <section class="project" id="whazzi">
       <p class="eyebrow">Software engineering &amp; product</p>
-      <h2>Whazzi: connecting a govtech startup's apps to WhatsApp</h2>
-      <p class="facts">
-        <b>Role:</b> developer and product manager responsible for the system ·
-        <b>Organization:</b> SASI, a govtech startup in the Brazilian Amazon · 2025–today
-      </p>
+      <h2>Whazzi</h2>
+      <p class="facts"><b>Role:</b> developer and product manager · SASI, a govtech startup in the Brazilian Amazon · 2025–today</p>
 
-      <div class="block">
-        <h3>Problem</h3>
-        <p>
-          In Brazil, WhatsApp is where most people already communicate, including with public services.
-          SASI's applications needed a reliable way to send and receive messages through WhatsApp,
-          instead of each product building its own integration.
-        </p>
-      </div>
-
-      <div class="block">
-        <h3>Process</h3>
-        <ul>
-          <li>Developed Whazzi, a shared system that connects SASI's applications to WhatsApp.</li>
-          <li>Took responsibility for it as product manager: defining requirements with the teams that use it and prioritizing its development.</li>
-          <li>Worked with Next.js, Nest.js and Supabase, including internationalization and message automations.</li>
-        </ul>
-      </div>
-
-      <div class="block">
-        <h3>Result</h3>
-        <p>
-          Whazzi is in use as SASI's integration layer with WhatsApp, and I continue to maintain and evolve it.
-        </p>
-      </div>
-
-      <div class="block">
-        <h3>What I learned</h3>
-        <p>
-          Owning a system end to end, from technical decisions to product priorities. Building messaging
-          infrastructure also made me think about the responsibility of systems that reach people directly in
-          their most personal app, a question close to what I want to research.
-        </p>
-        <ul class="tags"><li>Next.js</li><li>Nest.js</li><li>Supabase</li><li>WhatsApp integration</li><li>Product management</li></ul>
-      </div>
+      <dl class="summary">
+        <dt>What</dt>
+        <dd>A shared system that connects SASI's applications to WhatsApp, where most Brazilians already communicate, including
+          with public services. Built with Next.js, Nest.js and Supabase.</dd>
+        <dt>Learned</dt>
+        <dd>Owning a system end to end, and the responsibility of software that reaches people directly in their most personal app.</dd>
+      </dl>
     </section>
-
 
     <!-- 5. Nota Fácil -->
     <section class="project" id="notafacil">
       <p class="eyebrow">Human-in-the-loop AI</p>
       <h2>Nota Fácil: an AI assistant that stops before it acts</h2>
-      <p class="facts">
-        <b>Role:</b> creator: problem definition, product requirements, safety rules and beta design ·
-        <b>Stage:</b> early beta, one real end-to-end run (December 2026)
-      </p>
+      <p class="facts"><b>Role:</b> creator · <b>Stage:</b> early beta, one real end-to-end run (December 2026)</p>
 
-      <div class="block">
-        <h3>Problem</h3>
-        <p>
-          Since November 2026, small businesses in Brazil's simplified tax regime must issue service invoices
-          on a new national government portal. The form has four screens and dozens of fields that barely change
-          from one invoice to the next, and a wrong tax code means rework and fiscal risk. Automating it is tempting,
-          but handing an AI agent the power to issue legal documents on someone's behalf raises the question I care
-          about most: how much autonomy should a system have, and where should the person stay in control?
-        </p>
-      </div>
+      <dl class="summary">
+        <dt>What</dt>
+        <dd>An AI assistant that fills in service invoices on Brazil's national tax portal from a one-sentence request, then
+          stops before "Issue" until the person approves that specific invoice. It never handles passwords and halts on anything unexpected.</dd>
+        <dt>How</dt>
+        <dd>Product requirements, explicit safety rules, and a beta plan with consent terms that logs every manual intervention
+          as a measure of how much control stays with the person.</dd>
+        <dt>Learned</dt>
+        <dd>Designing an agent is mostly designing its limits, and counting interventions makes "who is in control?" observable.</dd>
+      </dl>
 
-      <div class="block">
-        <h3>Process</h3>
-        <ul>
-          <li>Wrote a product requirements document: personas (recurring service providers and accounting offices),
-            the regulation behind the change, the value proposition and a phased plan.</li>
-          <li>Built the assistant as a Claude skill that runs in the person's own browser session. The person writes one
-            sentence ("invoice for Client A, R$ 1,000, description X"); the assistant drafts the invoice from the person's
-            profile, fills in the portal and compares the final screen with the approved draft.</li>
-          <li>Designed explicit safety rules: it never asks for or stores government passwords; it never clicks "Issue"
-            without an explicit approval for that specific invoice; it stops at logins, captchas, unexpected values or any
-            case outside its scope; and it treats text read from the portal as data, not instructions.</li>
-          <li>Designed a 4–6 week beta with 3–5 providers that logs every manual intervention, with consent terms and
-            metrics: share of invoices without intervention, invoices that differ from what was approved (target: zero),
-            and time from request to final screen.</li>
-        </ul>
-      </div>
-
-      <div class="block">
-        <h3>Result</h3>
-        <p>
-          On December 8, 2026, the assisted flow worked end to end with one real invoice. The beta with
-          external users has not run yet, so there are no usage results so far.
-        </p>
-      </div>
-
-      <div class="block">
-        <h3>What I learned</h3>
-        <p>
-          Designing an AI agent is mostly designing its limits: when it should stop, what it must show the person, and
-          how to measure every time a human had to step in. Counting interventions turned "is the person in control?" into
-          something observable, a method I would like to bring to research on recommender systems and user autonomy.
-        </p>
-        <ul class="tags"><li>AI agents</li><li>Human-in-the-loop</li><li>Product requirements</li><li>Safety design</li><li>Civic tech</li></ul>
-      </div>
+      <ul class="docs">
+        <li><a href="../docs/nota-facil-prd-pt.pdf">Product requirements document</a> <span>PDF · Portuguese · 2026</span></li>
+      </ul>
     </section>
 
   </div>

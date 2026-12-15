@@ -112,3 +112,17 @@ footer a { margin-right: 1rem; }
 .hobbies h3 { font-family: inherit; font-size: 1rem; color: var(--indigo); margin: 0 0 .3rem; }
 .hobbies p { margin: 0; font-size: .95rem; color: var(--ink); }
 @media (max-width: 640px) { .hobbies { grid-template-columns: 1fr; } }
+
+/* Concise portfolio */
+.summary { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: .5rem 1rem; margin: 0 0 1.2rem; }
+.summary dt { font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; color: var(--indigo); font-weight: 700; padding-top: .2rem; }
+.summary dd { margin: 0; }
+.gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.gallery figure { margin: 1rem 0; }
+.docs { list-style: none; padding: 0; margin: 1rem 0 0; }
+.docs li { padding: .6rem 0; border-top: 1px solid var(--line); }
+.docs li:last-child { border-bottom: 1px solid var(--line); }
+.docs a { font-weight: 600; text-decoration: none; }
+.docs a::before { content: "↓ "; color: var(--amber); }
+.docs span { color: var(--muted); font-size: .85rem; margin-left: .4rem; }
+@media (max-width: 640px) { .summary { grid-template-columns: 1fr; } .gallery { grid-template-columns: 1fr; } }
