@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" role="img" aria-label="Illustration: several apps connected through one service to chat messages">
 <rect width="400" height="225" fill="#e8f3ef"/>
-<g fill="#fff" stroke="#3e8a72" stroke-width="2"><rect x="30" y="35" width="60" height="40" rx="8"/><rect x="30" y="92" width="60" height="40" rx="8"/><rect x="30" y="149" width="60" height="40" rx="8"/></g>
-<g stroke="#3e8a72" stroke-width="2" fill="none" opacity=".6"><path d="M90 55 C130 55 130 112 165 112"/><path d="M90 112 L165 112"/><path d="M90 169 C130 169 130 112 165 112"/><path d="M235 112 L265 112"/></g>
+<g fill="#fff" stroke="#5f7f68" stroke-width="2"><rect x="30" y="35" width="60" height="40" rx="8"/><rect x="30" y="92" width="60" height="40" rx="8"/><rect x="30" y="149" width="60" height="40" rx="8"/></g>
+<g stroke="#5f7f68" stroke-width="2" fill="none" opacity=".6"><path d="M90 55 C130 55 130 112 165 112"/><path d="M90 112 L165 112"/><path d="M90 169 C130 169 130 112 165 112"/><path d="M235 112 L265 112"/></g>
 <circle cx="200" cy="112" r="35" fill="#2f6b58"/>
 <g fill="#fff"><circle cx="188" cy="112" r="4"/><circle cx="200" cy="112" r="4"/><circle cx="212" cy="112" r="4"/></g>
-<path d="M270 55 h95 a10 10 0 0 1 10 10 v22 a10 10 0 0 1 -10 10 h-80 l-15 12 z" fill="#3e8a72"/>
-<path d="M280 120 h85 a10 10 0 0 1 10 10 v22 a10 10 0 0 1 -10 10 h-85 a10 10 0 0 1 -10 -10 v-22 a10 10 0 0 1 10 -10z" fill="#fff" stroke="#3e8a72" stroke-width="2"/>
+<path d="M270 55 h95 a10 10 0 0 1 10 10 v22 a10 10 0 0 1 -10 10 h-80 l-15 12 z" fill="#5f7f68"/>
+<path d="M280 120 h85 a10 10 0 0 1 10 10 v22 a10 10 0 0 1 -10 10 h-85 a10 10 0 0 1 -10 -10 v-22 a10 10 0 0 1 10 -10z" fill="#fff" stroke="#5f7f68" stroke-width="2"/>
 <g fill="#fff" opacity=".8"><rect x="285" y="68" width="70" height="6" rx="3"/><rect x="285" y="80" width="45" height="6" rx="3"/></g>
-<g fill="#3e8a72" opacity=".5"><rect x="285" y="133" width="70" height="6" rx="3"/><rect x="285" y="145" width="40" height="6" rx="3"/></g>
+<g fill="#5f7f68" opacity=".5"><rect x="285" y="133" width="70" height="6" rx="3"/><rect x="285" y="145" width="40" height="6" rx="3"/></g>
 </svg>
