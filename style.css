@@ -145,3 +145,4 @@ footer a { margin-right: 1rem; }
 .stack { list-style: none; padding: 0; margin: 0 0 1rem; display: flex; flex-wrap: wrap; gap: .45rem; }
 .stack li { background: #ecebf4; color: var(--indigo); border-radius: 999px; padding: .2rem .75rem; font-size: .88rem; font-weight: 600; }
 .docs a[href^="http"]::before { content: "↗ "; }
+.video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 10px; background: #000; }
