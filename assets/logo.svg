@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Fernanda Elimelek logo: the letter F joined to the Hebrew letter gimel">
   <circle cx="32" cy="32" r="32" fill="#fffaf7"/>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.5">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="7.5">
     <path d="M12 19 H32" stroke="#9a6a2a"/>
     <path d="M32 35 L17 48" stroke="#9a6a2a"/>
     <path d="M32 19 H52 M32 19 V50 M32 35 H45" stroke="#9a5560"/>
