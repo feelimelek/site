@@ -242,3 +242,13 @@ footer a:hover { color: #fff; text-decoration: underline; }
 .langtags { margin: 0; }
 .langtags span { font-weight: 800; margin-right: .35rem; }
 .langtags a { color: inherit; text-decoration: underline; }
+
+/* docs rows: allow long meta text to wrap instead of squeezing the title */
+.docs li > a { flex: 1 1 45%; min-width: 0; }
+.docs li > span { white-space: normal; text-align: right; flex: 0 1 50%; }
+@media (max-width: 640px) { .docs li > span { text-align: left; flex: none; } }
+@media (max-width: 640px) { .docs li > a { flex: none; max-width: 100%; } }
+
+.docs li > a { display: flex; align-items: baseline; }
+.docs li > a::before { flex: none; }
+@media (max-width: 640px) { .docs li { align-items: stretch; } }
