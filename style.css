@@ -62,7 +62,6 @@ nav a.nav-cta:hover { background: #fff; color: var(--rose-dark); }
   display: inline-flex; align-items: center; gap: .5rem; text-transform: uppercase; letter-spacing: .14em;
   font-size: .74rem; color: var(--honey-dark); font-weight: 700; margin: 0 0 1rem;
 }
-.eyebrow::before { content: ""; width: 1.6rem; height: 2px; background: currentColor; }
 .hero h1 { font-size: clamp(2.4rem, 5.2vw, 3.9rem); font-weight: 800; margin: 0 0 1.25rem; max-width: 18ch; }
 .hero h1 em { font-style: normal; color: var(--rose); }
 .lede { font-size: 1.2rem; line-height: 1.6; color: var(--muted); max-width: 40rem; margin: 0; }
