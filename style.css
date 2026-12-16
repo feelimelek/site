@@ -142,3 +142,6 @@ footer a { margin-right: 1rem; }
 .profiles a { font-weight: 600; }
 .home-links li:nth-child(4) a { border-top-color: var(--amber); }
 .home-links li:nth-child(3) a { border-top-color: var(--indigo); }
+.stack { list-style: none; padding: 0; margin: 0 0 1rem; display: flex; flex-wrap: wrap; gap: .45rem; }
+.stack li { background: #ecebf4; color: var(--indigo); border-radius: 999px; padding: .2rem .75rem; font-size: .88rem; font-weight: 600; }
+.docs a[href^="http"]::before { content: "↗ "; }
