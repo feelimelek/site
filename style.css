@@ -212,11 +212,12 @@ footer a:hover { color: #fff; text-decoration: underline; }
 /* Portfolio: 2 featured + 3 */
 .index-feature { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 .index-feature li { grid-column: span 2; }
-.index-feature li:nth-child(-n+2) { grid-column: span 3; }
-.index-feature li:nth-child(-n+2) img { aspect-ratio: 16 / 9; }
+.index-feature li:nth-child(-n+2) { grid-column: span 2; }
+
 @media (max-width: 900px) { .index-feature { grid-template-columns: repeat(2, minmax(0, 1fr)); } .index-feature li, .index-feature li:nth-child(-n+2) { grid-column: span 1; } }
 @media (max-width: 640px) { .index-feature { grid-template-columns: 1fr; } }
 .docs span a { font-weight: 500; color: var(--rose); text-decoration: underline; }
 .docs span a::before { content: none; }
 .welcome { font-size: 1.08rem; color: var(--muted); margin: 0 0 1.5rem; }
 .welcome strong { color: var(--ink); font-weight: 700; }
+.video video { display: block; width: 100%; border-radius: var(--radius); background: #000; box-shadow: var(--shadow); }

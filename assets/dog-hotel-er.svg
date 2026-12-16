@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Plus Jakarta Sans, Arial, sans-serif" role="img" aria-label="Entity-relationship diagram of the dog hotel database: an owner has an address and pets; each pet has a diet and can take several medications through a link table.">
+  <rect width="760" height="400" fill="#fffaf7"/>
+  <g stroke="#a8916f" stroke-width="2" fill="none">
+    <path d="M170 95 H210"/><path d="M360 95 H400"/><path d="M550 95 H590"/>
+    <path d="M475 150 V230"/><path d="M550 285 H590"/>
+  </g>
+  <g font-size="11" fill="#6b5a4e">
+    <text x="176" y="88">1</text><text x="200" y="88">n</text>
+    <text x="366" y="88">1</text><text x="390" y="88">n</text>
+    <text x="556" y="88">n</text><text x="580" y="88">1</text>
+    <text x="481" y="168">1</text><text x="481" y="222">n</text>
+    <text x="556" y="278">n</text><text x="580" y="278">1</text>
+  </g>
+  <g>
+    <rect x="20" y="40" width="150" height="110" rx="10" fill="#fff" stroke="#ead9cf" stroke-width="1.5"/>
+    <rect x="20" y="40" width="150" height="30" rx="10" fill="#9a6a2a"/><rect x="20" y="60" width="150" height="10" fill="#9a6a2a"/>
+    <text x="32" y="60" fill="#fff" font-weight="700" font-size="14">Address</text>
+    <text x="32" y="92" font-size="12" fill="#2e2521">address_id (PK)</text>
+    <text x="32" y="110" font-size="12" fill="#6b5a4e">street, district</text>
+    <text x="32" y="128" font-size="12" fill="#6b5a4e">city, state, zip</text>
+
+    <rect x="210" y="40" width="150" height="110" rx="10" fill="#fff" stroke="#ead9cf" stroke-width="1.5"/>
+    <rect x="210" y="40" width="150" height="30" rx="10" fill="#9a6a2a"/><rect x="210" y="60" width="150" height="10" fill="#9a6a2a"/>
+    <text x="222" y="60" fill="#fff" font-weight="700" font-size="14">Owner</text>
+    <text x="222" y="92" font-size="12" fill="#2e2521">owner_id (PK)</text>
+    <text x="222" y="110" font-size="12" fill="#6b5a4e">name, phone</text>
+    <text x="222" y="128" font-size="12" fill="#6b5a4e">emergency contact</text>
+
+    <rect x="400" y="40" width="150" height="110" rx="10" fill="#fff" stroke="#b8333f" stroke-width="2"/>
+    <rect x="400" y="40" width="150" height="30" rx="10" fill="#b8333f"/><rect x="400" y="60" width="150" height="10" fill="#b8333f"/>
+    <text x="412" y="60" fill="#fff" font-weight="700" font-size="14">Pet</text>
+    <text x="412" y="92" font-size="12" fill="#2e2521">pet_id (PK)</text>
+    <text x="412" y="110" font-size="12" fill="#6b5a4e">name, birth date</text>
+    <text x="412" y="128" font-size="12" fill="#6b5a4e">special conditions</text>
+
+    <rect x="590" y="40" width="150" height="110" rx="10" fill="#fff" stroke="#ead9cf" stroke-width="1.5"/>
+    <rect x="590" y="40" width="150" height="30" rx="10" fill="#9a6a2a"/><rect x="590" y="60" width="150" height="10" fill="#9a6a2a"/>
+    <text x="602" y="60" fill="#fff" font-weight="700" font-size="14">Diet</text>
+    <text x="602" y="92" font-size="12" fill="#2e2521">diet_id (PK)</text>
+    <text x="602" y="110" font-size="12" fill="#6b5a4e">food, frequency</text>
+    <text x="602" y="128" font-size="12" fill="#6b5a4e">restrictions</text>
+
+    <rect x="400" y="230" width="150" height="110" rx="10" fill="#fff" stroke="#ead9cf" stroke-width="1.5"/>
+    <rect x="400" y="230" width="150" height="30" rx="10" fill="#5f7f68"/><rect x="400" y="250" width="150" height="10" fill="#5f7f68"/>
+    <text x="412" y="250" fill="#fff" font-weight="700" font-size="14">Pet medication</text>
+    <text x="412" y="282" font-size="12" fill="#2e2521">link_id (PK)</text>
+    <text x="412" y="300" font-size="12" fill="#6b5a4e">pet_id (FK)</text>
+    <text x="412" y="318" font-size="12" fill="#6b5a4e">medication_id (FK)</text>
+
+    <rect x="590" y="230" width="150" height="110" rx="10" fill="#fff" stroke="#ead9cf" stroke-width="1.5"/>
+    <rect x="590" y="230" width="150" height="30" rx="10" fill="#9a6a2a"/><rect x="590" y="250" width="150" height="10" fill="#9a6a2a"/>
+    <text x="602" y="250" fill="#fff" font-weight="700" font-size="14">Medication</text>
+    <text x="602" y="282" font-size="12" fill="#2e2521">medication_id (PK)</text>
+    <text x="602" y="300" font-size="12" fill="#6b5a4e">name, maker</text>
+    <text x="602" y="318" font-size="12" fill="#6b5a4e">registration, usage</text>
+  </g>
+  <text x="20" y="385" font-size="12" fill="#6b5a4e">PostgreSQL schema behind a FastAPI REST API (list, create, update and delete for each entity)</text>
+</svg>
