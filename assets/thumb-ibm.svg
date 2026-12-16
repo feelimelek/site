@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" role="img" aria-label="Illustration: devices sending data to a web dashboard">
 <rect width="400" height="225" fill="#f5e6de"/>
-<g fill="#9a5560"><circle cx="50" cy="50" r="9"/><circle cx="40" cy="112" r="9"/><circle cx="55" cy="175" r="9"/><circle cx="110" cy="80" r="7"/><circle cx="105" cy="150" r="7"/></g>
-<g stroke="#9a5560" stroke-width="2" opacity=".35" fill="none"><path d="M59 50 L190 95"/><path d="M49 112 L190 112"/><path d="M64 175 L190 130"/><path d="M117 80 L190 100"/><path d="M112 150 L190 125"/></g>
-<rect x="190" y="45" width="180" height="135" rx="10" fill="#fff" stroke="#9a5560" stroke-width="2"/>
-<rect x="190" y="45" width="180" height="22" rx="10" fill="#9a5560"/><rect x="190" y="57" width="180" height="10" fill="#9a5560"/>
+<g fill="#b8333f"><circle cx="50" cy="50" r="9"/><circle cx="40" cy="112" r="9"/><circle cx="55" cy="175" r="9"/><circle cx="110" cy="80" r="7"/><circle cx="105" cy="150" r="7"/></g>
+<g stroke="#b8333f" stroke-width="2" opacity=".35" fill="none"><path d="M59 50 L190 95"/><path d="M49 112 L190 112"/><path d="M64 175 L190 130"/><path d="M117 80 L190 100"/><path d="M112 150 L190 125"/></g>
+<rect x="190" y="45" width="180" height="135" rx="10" fill="#fff" stroke="#b8333f" stroke-width="2"/>
+<rect x="190" y="45" width="180" height="22" rx="10" fill="#b8333f"/><rect x="190" y="57" width="180" height="10" fill="#b8333f"/>
 <g fill="#a8742f"><rect x="208" y="140" width="16" height="28"/><rect x="232" y="120" width="16" height="48"/><rect x="256" y="130" width="16" height="38"/><rect x="280" y="104" width="16" height="64"/></g>
-<polyline points="306,160 322,130 338,142 354,100" fill="none" stroke="#9a5560" stroke-width="3"/>
-<g fill="#9a5560" opacity=".25"><rect x="208" y="80" width="90" height="8" rx="4"/><rect x="208" y="94" width="60" height="8" rx="4"/></g>
+<polyline points="306,160 322,130 338,142 354,100" fill="none" stroke="#b8333f" stroke-width="3"/>
+<g fill="#b8333f" opacity=".25"><rect x="208" y="80" width="90" height="8" rx="4"/><rect x="208" y="94" width="60" height="8" rx="4"/></g>
 </svg>

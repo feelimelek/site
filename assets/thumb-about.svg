@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" role="img" aria-label="Illustration: a profile card with a portrait and text lines">
 <rect width="400" height="225" fill="#f5e6de"/>
-<rect x="90" y="45" width="220" height="135" rx="14" fill="#fff" stroke="#9a5560" stroke-width="6"/>
+<rect x="90" y="45" width="220" height="135" rx="14" fill="#fff" stroke="#b8333f" stroke-width="6"/>
 <circle cx="145" cy="100" r="24" fill="#a8742f"/><path d="M110 160 q35-40 70 0" fill="#a8742f"/>
-<g stroke="#9a5560" stroke-width="8" stroke-linecap="round"><path d="M200 85 H280"/><path d="M200 110 H265" opacity=".5"/><path d="M200 135 H275" opacity=".3"/></g>
+<g stroke="#b8333f" stroke-width="8" stroke-linecap="round"><path d="M200 85 H280"/><path d="M200 110 H265" opacity=".5"/><path d="M200 135 H275" opacity=".3"/></g>
 </svg>
