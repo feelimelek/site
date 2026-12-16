@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Fernanda Elimelek · Portfolio</title>
   <meta name="description" content="Portfolio of Fernanda Elimelek: recommendation systems for well-being, research on schizophrenia and neurodevelopment, and software engineering work.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -17,111 +20,185 @@
       <a href="../about/">About</a>
       <a href="../portfolio/" aria-current="page">Portfolio</a>
       <a href="../beyond/">Beyond code</a>
-      <a href="https://github.com/feelimelek">GitHub</a>
+      <a class="nav-cta" href="https://www.linkedin.com/in/fernanda-elimelek-8b14601b2">Contact</a>
     </nav>
   </div>
 </header>
 
 <main id="top">
-  <div class="wrap">
-
-    <section class="hero">
-      <p class="eyebrow">Portfolio</p>
-      <h1>Building technology that starts from human questions</h1>
-      <p class="lede">
-        Software developer from São Paulo, Brazil (B.Sc. Information Systems, University of São Paulo).
-        I am interested in how recommendation systems can support people's autonomy, well-being and genuine
-        connection instead of competing for their attention.
-      </p>
-      <p class="interests">
-        <b>Research interests:</b> recommender systems and user autonomy · algorithmic literacy and transparency ·
-        technology for well-being and genuine connection · online harms and content moderation
-      </p>
-
-      <p class="profiles"><b>Profiles:</b> <a href="https://github.com/feelimelek">GitHub</a> · <a href="https://www.linkedin.com/in/fernanda-elimelek-8b14601b2">LinkedIn</a></p>
-
-      <ul class="index">
-        <li><a href="#getby"><img src="../assets/simboh-logo.jpg" alt=""><strong>GetBy → Simboh</strong><span>Mood-based recommendations crowdsourced from a community · 2016–today</span></a></li>
-        <li><a href="#research"><img src="../assets/research-gene-network.jpg" alt=""><strong>Schizophrenia research</strong><span>High-school research in genetics and bioinformatics · 2016–2018</span></a></li>
-        <li><a href="#ibm"><img src="../assets/thumb-ibm.svg" alt=""><strong>Front end for a large-scale IoT system</strong><span>Software development at IBM · 2021–2025</span></a></li>
-        <li><a href="#whazzi"><img src="../assets/thumb-whazzi.svg" alt=""><strong>Whazzi</strong><span>Connecting a govtech startup's apps to WhatsApp · 2025–today</span></a></li>
-        <li><a href="#notafacil"><img src="../assets/thumb-notafacil.svg" alt=""><strong>Nota Fácil</strong><span>An AI assistant that stops for human approval · 2026</span></a></li>
-      </ul>
-    </section>
-
-    <section class="project" id="getby">
-      <p class="eyebrow">Product &amp; applied research · 2016–today</p>
-      <h2>GetBy → Simboh</h2>
-      <p class="facts">An app that recommends things to do, and people to do them with, based on how you feel. Prototype, not yet tested with users.</p>
-      <div class="gallery">
-        <figure><img src="../assets/getby-screen-flow.jpg" alt="Four GetBy prototype screens: home, emotion picker, list of suggestions and a suggestion detail." loading="lazy"><figcaption>GetBy prototype (2023)</figcaption></figure>
-        <figure><img src="../assets/simboh-identity.jpg" alt="Simboh visual identity board: palette, logo variations and typeface." loading="lazy"><figcaption>Simboh visual identity (2026)</figcaption></figure>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Portfolio</p>
+        <h1>Building technology that starts from <em>human questions</em></h1>
+        <p class="lede">
+          Software developer from São Paulo, Brazil (B.Sc. Information Systems, University of São Paulo).
+          I am interested in how recommendation systems can support people's autonomy, well-being and genuine
+          connection instead of competing for their attention.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#getby">See the projects ↓</a>
+          <a class="btn btn-ghost" href="https://github.com/feelimelek">GitHub ↗</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/fernanda-elimelek-8b14601b2">LinkedIn ↗</a>
+        </div>
       </div>
-      <figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/O4PciJFoxx8" title="GetBy pitch video for the Technovation Challenge" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe><figcaption>Technovation Challenge pitch video (2017)</figcaption></figure>
-      <ul class="docs">
-        <li><a href="../docs/getby-business-plan-en.pdf">Business plan</a> <span>2017 · English</span></li>
-        <li><a href="../docs/getby-undergraduate-thesis-pt.pdf">Undergraduate thesis</a> <span>2023 · Portuguese</span></li>
-        <li><a href="../docs/getby-pitch-deck-pt.pdf">Pitch deck</a> <span>Portuguese</span></li>
-        <li><a href="../docs/simboh-marketing-plan-en.pdf">Simboh marketing plan</a> <span>2026 · English</span></li>
-        <li><a href="https://www.youtube.com/watch?v=O4PciJFoxx8">Technovation pitch video</a> <span>2017 · YouTube</span></li>
-        <li><a href="https://github.com/feelimelek/get-by">Prototype code</a> <span>GitHub</span></li>
-      </ul>
-      <p class="more"><a href="simboh/">Timeline and more images →</a></p>
-    </section>
+      <aside class="panel">
+        <h2>Research interests</h2>
+        <ul class="chips interests">
+          <li>Recommender systems and user autonomy</li>
+          <li>Algorithmic literacy and transparency</li>
+          <li>Technology for well-being and genuine connection</li>
+          <li>Online harms and content moderation</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
 
-    <section class="project" id="research">
-      <p class="eyebrow">Scientific research · 2016–2018</p>
-      <h2>Schizophrenia: evolution and neurodevelopment</h2>
-      <p class="facts">High-school research in genetics and bioinformatics, mentored by Carolina Cappi. 3rd place and ABRIC award at MOSTRATEC 2017; FEBRACE 2018 finalist.</p>
-      <figure><a href="../docs/schizophrenia-poster-en.pdf"><img src="../assets/research-poster-en.jpg" alt="Research poster on schizophrenia, evolution and neurodevelopment." loading="lazy"></a><figcaption>Research poster, 2017 (English translation)</figcaption></figure>
-      <ul class="docs">
-        <li><a href="../docs/schizophrenia-poster-en.pdf">Poster</a> <span>2017 · English translation</span></li>
-        <li><a href="../docs/schizophrenia-poster-pt.pdf">Poster, original</a> <span>2017 · Portuguese</span></li>
-        <li><a href="../docs/schizophrenia-research-report-pt.pdf">Research report</a> <span>2017 · Portuguese</span></li>
+  <section class="band band-alt">
+    <div class="wrap">
+      <div class="band-head">
+        <h2>Selected work</h2>
+        <p>Five projects across product, research and software engineering. Documents and code are linked in each one.</p>
+      </div>
+      <ul class="index index-feature">
+        <li><a href="#getby"><img src="../assets/simboh-logo.jpg" alt=""><div class="card-body"><span class="card-kicker">01 · Product &amp; research · 2016–today</span><strong>GetBy → Simboh</strong><span>Mood-based recommendations crowdsourced from a community.</span></div></a></li>
+        <li><a href="#research"><img src="../assets/research-gene-network.jpg" alt=""><div class="card-body"><span class="card-kicker">02 · Scientific research · 2016–2018</span><strong>Schizophrenia research</strong><span>High-school research in genetics and bioinformatics.</span></div></a></li>
+        <li><a href="#ibm"><img src="../assets/thumb-ibm.svg" alt=""><div class="card-body"><span class="card-kicker">03 · IBM Brazil · 2021–2025</span><strong>Front end for a large-scale IoT system</strong><span>Software development for enterprise clients.</span></div></a></li>
+        <li><a href="#whazzi"><img src="../assets/thumb-whazzi.svg" alt=""><div class="card-body"><span class="card-kicker">04 · SASI · 2025–today</span><strong>Whazzi</strong><span>Connecting a govtech startup's apps to WhatsApp.</span></div></a></li>
+        <li><a href="#notafacil"><img src="../assets/thumb-notafacil.svg" alt=""><div class="card-body"><span class="card-kicker">05 · Human-in-the-loop AI · 2026</span><strong>Nota Fácil</strong><span>An AI assistant that stops for human approval.</span></div></a></li>
       </ul>
-      <p class="more"><a href="research/">Timeline →</a></p>
-    </section>
+    </div>
+  </section>
 
-    <section class="project" id="ibm">
-      <p class="eyebrow">Software engineering · IBM Brazil · 2021–2025</p>
-      <h2>Front end for a large-scale IoT system</h2>
-      <p class="facts">Intern, then application developer, for a major Brazilian energy client and, before that, large Brazilian banks.</p>
-      <ul class="stack">
-        <li>React</li><li>Angular</li><li>React Native</li><li>Highcharts</li><li>Material UI</li><li>Django REST</li><li>GitLab CI</li><li>Jenkins</li><li>SAFe</li>
-      </ul>
-      <ul class="docs">
-        <li><a href="https://github.com/feelimelek/angular-crud">Angular CRUD</a> <span>GitHub · study project</span></li>
-        <li><a href="https://github.com/feelimelek/curso-react-native-notas">React Native notes app</a> <span>GitHub · study project</span></li>
-      </ul>
-    </section>
+  <section class="case" id="getby">
+    <div class="wrap case-grid">
+      <div class="case-meta">
+        <span class="case-num">01</span>
+        <p class="eyebrow">Product &amp; applied research · 2016–today</p>
+        <h2>GetBy → Simboh</h2>
+        <p class="facts">An app that recommends things to do, and people to do them with, based on how you feel. Prototype, not yet tested with users.</p>
+        <h3 class="docs-title">Documents</h3>
+        <ul class="docs">
+          <li><a href="../docs/getby-business-plan-en.pdf">Business plan</a> <span>2017 · English</span></li>
+          <li><a href="../docs/getby-undergraduate-thesis-pt.pdf">Undergraduate thesis</a> <span>2023 · Portuguese</span></li>
+          <li><a href="../docs/getby-pitch-deck-pt.pdf">Pitch deck</a> <span>Portuguese</span></li>
+          <li><a href="../docs/simboh-marketing-plan-en.pdf">Simboh marketing plan</a> <span>2026 · English</span></li>
+          <li><a href="https://www.youtube.com/watch?v=O4PciJFoxx8">Technovation pitch video</a> <span>2017 · YouTube</span></li>
+          <li><a href="https://github.com/feelimelek/get-by">Prototype code</a> <span>GitHub</span></li>
+        </ul>
+        <p class="more"><a href="simboh/">Timeline and more images →</a></p>
+      </div>
+      <div class="case-media">
+        <figure><img src="../assets/getby-screen-flow.jpg" alt="Four GetBy prototype screens: home, emotion picker, list of suggestions and a suggestion detail." loading="lazy"><figcaption>GetBy prototype (2023)</figcaption></figure>
+        <div class="gallery">
+          <figure><img src="../assets/simboh-identity.jpg" alt="Simboh visual identity board: palette, logo variations and typeface." loading="lazy"><figcaption>Simboh visual identity (2026)</figcaption></figure>
+          <figure><img src="../assets/simboh-logo.jpg" alt="Simboh logo." loading="lazy"><figcaption>Simboh logo (2026)</figcaption></figure>
+        </div>
+        <figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/O4PciJFoxx8" title="GetBy pitch video for the Technovation Challenge" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe><figcaption>Technovation Challenge pitch video (2017)</figcaption></figure>
+      </div>
+    </div>
+  </section>
 
-    <section class="project" id="whazzi">
-      <p class="eyebrow">Software engineering &amp; product · SASI · 2025–today</p>
-      <h2>Whazzi</h2>
-      <p class="facts">A shared service that connects a govtech startup's apps to WhatsApp. Developer and product manager.</p>
-      <figure><img src="../assets/whazzi-diagram.svg" alt="Diagram: three SASI applications send messages to Whazzi, a shared service that delivers them to people on WhatsApp and routes replies back."><figcaption>How Whazzi fits in (simplified)</figcaption></figure>
-    </section>
+  <section class="case" id="research">
+    <div class="wrap case-grid">
+      <div class="case-meta">
+        <span class="case-num">02</span>
+        <p class="eyebrow">Scientific research · 2016–2018</p>
+        <h2>Schizophrenia: evolution and neurodevelopment</h2>
+        <p class="facts">High-school research in genetics and bioinformatics, mentored by Carolina Cappi. 3rd place and ABRIC award at MOSTRATEC 2017; FEBRACE 2018 finalist.</p>
+        <h3 class="docs-title">Documents</h3>
+        <ul class="docs">
+          <li><a href="../docs/schizophrenia-poster-en.pdf">Poster</a> <span>2017 · English translation</span></li>
+          <li><a href="../docs/schizophrenia-poster-pt.pdf">Poster, original</a> <span>2017 · Portuguese</span></li>
+          <li><a href="../docs/schizophrenia-research-report-pt.pdf">Research report</a> <span>2017 · Portuguese</span></li>
+        </ul>
+        <p class="more"><a href="research/">Timeline →</a></p>
+      </div>
+      <div class="case-media">
+        <figure><a href="../docs/schizophrenia-poster-en.pdf"><img src="../assets/research-poster-en.jpg" alt="Research poster on schizophrenia, evolution and neurodevelopment." loading="lazy"></a><figcaption>Research poster, 2017 (English translation)</figcaption></figure>
+      </div>
+    </div>
+  </section>
 
-    <section class="project" id="notafacil">
-      <p class="eyebrow">Human-in-the-loop AI · 2026</p>
-      <h2>Nota Fácil</h2>
-      <p class="facts">An AI assistant that fills in service invoices on Brazil's national tax portal and stops for the person's approval before issuing. Early beta.</p>
-      <ul class="docs">
-        <li><a href="../docs/nota-facil-prd-pt.pdf">Product requirements document</a> <span>2026 · Portuguese</span></li>
-      </ul>
-    </section>
+  <section class="case" id="ibm">
+    <div class="wrap case-grid">
+      <div class="case-meta">
+        <span class="case-num">03</span>
+        <p class="eyebrow">Software engineering · IBM Brazil · 2021–2025</p>
+        <h2>Front end for a large-scale IoT system</h2>
+        <p class="facts">Intern, then application developer, for a major Brazilian energy client and, before that, large Brazilian banks.</p>
+      </div>
+      <div class="case-media">
+        <h3 class="docs-title" style="margin-top:0">Stack</h3>
+        <ul class="stack">
+          <li>React</li><li>Angular</li><li>React Native</li><li>Highcharts</li><li>Material UI</li><li>Django REST</li><li>GitLab CI</li><li>Jenkins</li><li>SAFe</li>
+        </ul>
+        <h3 class="docs-title">Study projects</h3>
+        <ul class="docs">
+          <li><a href="https://github.com/feelimelek/angular-crud">Angular CRUD</a> <span>GitHub</span></li>
+          <li><a href="https://github.com/feelimelek/curso-react-native-notas">React Native notes app</a> <span>GitHub</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-  </div>
+  <section class="case case-whazzi" id="whazzi">
+    <div class="wrap case-grid">
+      <div class="case-meta">
+        <span class="case-num">04</span>
+        <p class="eyebrow">Software engineering &amp; product · SASI · 2025–today</p>
+        <h2>Whazzi</h2>
+        <p class="facts">A shared service that connects a govtech startup's apps to WhatsApp. Developer and product manager.</p>
+      </div>
+      <div class="case-media">
+        <figure><img src="../assets/whazzi-diagram.svg" alt="Diagram: three SASI applications send messages to Whazzi, a shared service that delivers them to people on WhatsApp and routes replies back."><figcaption>How Whazzi fits in (simplified)</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="case" id="notafacil">
+    <div class="wrap case-grid">
+      <div class="case-meta">
+        <span class="case-num">05</span>
+        <p class="eyebrow">Human-in-the-loop AI · 2026</p>
+        <h2>Nota Fácil</h2>
+        <p class="facts">An AI assistant that fills in service invoices on Brazil's national tax portal and stops for the person's approval before issuing. Early beta.</p>
+      </div>
+      <div class="case-media">
+        <figure><img src="../assets/thumb-notafacil.svg" alt="Nota Fácil illustration." loading="lazy"></figure>
+        <ul class="docs">
+          <li><a href="../docs/nota-facil-prd-pt.pdf">Product requirements document</a> <span>2026 · Portuguese</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p>
-      <a href="../portfolio/">Portfolio</a>
-      <a href="https://github.com/feelimelek">GitHub</a>
-      <a href="https://www.linkedin.com/in/fernanda-elimelek-8b14601b2">LinkedIn</a>
-    </p>
-    <p>© 2026 Fernanda Elimelek</p>
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Fernanda Elimelek</p>
+        <p>Software developer and product manager from São Paulo, Brazil. Building technology that starts from human questions.</p>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="../">Home</a></li>
+          <li><a href="../about/">About</a></li>
+          <li><a href="../portfolio/">Portfolio</a></li>
+          <li><a href="../beyond/">Beyond code</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Elsewhere</h3>
+        <ul>
+          <li><a href="https://github.com/feelimelek">GitHub ↗</a></li>
+          <li><a href="https://www.linkedin.com/in/fernanda-elimelek-8b14601b2">LinkedIn ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-bottom">© 2026 Fernanda Elimelek</p>
   </div>
 </footer>
 
