@@ -37,11 +37,7 @@ h1, h2, h3 { font-family: var(--font); line-height: 1.15; letter-spacing: -.02em
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; height: 4.25rem; }
 .brand { display: flex; align-items: center; gap: .6rem; font-weight: 700; font-size: 1.05rem; text-decoration: none; color: #fff; letter-spacing: -.01em; }
 .brand:hover { color: #fff; }
-.brand span { color: #f5e6de; font-weight: 500; }
-.brand::before {
-  content: "FE"; display: grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: 50%;
-  background: #fffaf7; color: var(--honey); font-size: .78rem; font-weight: 800; letter-spacing: .02em;
-}
+.brand img { display: block; width: 2.25rem; height: 2.25rem; }
 nav { display: flex; align-items: center; gap: .25rem; }
 nav a { padding: .45rem .8rem; border-radius: 999px; text-decoration: none; color: #fffaf7; font-size: .93rem; font-weight: 500; }
 nav a:hover { color: #fff; background: rgba(255,255,255,.12); }
