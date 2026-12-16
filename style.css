@@ -210,9 +210,11 @@ footer a:hover { color: #fff; text-decoration: underline; }
 }
 
 /* Portfolio: 2 featured + 3 */
-.index-feature { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-.index-feature li { grid-column: span 2; }
-.index-feature li:nth-child(-n+2) { grid-column: span 2; }
+.index-feature { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+.index-feature li { grid-column: span 1; }
+.index-feature li:nth-child(-n+2) { grid-column: span 1; }
+.index-feature strong { font-size: 1.02rem; }
+.index-feature .card-body { padding: 1.1rem 1.15rem 1.25rem; }
 
 @media (max-width: 900px) { .index-feature { grid-template-columns: repeat(2, minmax(0, 1fr)); } .index-feature li, .index-feature li:nth-child(-n+2) { grid-column: span 1; } }
 @media (max-width: 640px) { .index-feature { grid-template-columns: 1fr; } }
